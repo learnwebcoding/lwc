@@ -4,7 +4,7 @@
 /* File: /web_server_root_directory/bom/web_browser_user_agent_string_values_sections.php.
  * Purpose: Web page <section></section> sections.
  * Used in: /web_server_root_directory/bom/web_browser_user_agent_string_values.php.
- * Last reviewed/updated: 16 Dec 2026.
+ * Last reviewed/updated: 22 Dec 2026.
  * Published: 21 Sep 2016. */
 return
    "<section>
@@ -2822,6 +2822,15 @@ return
      <p>Edge 159.0.4402.55 64-bit<br />
      mozilla/5.0 (windows nt 10.0; win64; x64) applewebkit/537.36 (khtml, like gecko) chrome/159.0.0.0 safari/537.36 edg/159.0.0.0</p>
 
+     <p>Edge 159.0.4402.70 64-bit<br />
+     mozilla/5.0 (windows nt 10.0; win64; x64) applewebkit/537.36 (khtml, like gecko) chrome/159.0.0.0 safari/537.36 edg/159.0.0.0</p>
+
+     <p>Edge 159.0.4402.72 64-bit<br />
+     mozilla/5.0 (windows nt 10.0; win64; x64) applewebkit/537.36 (khtml, like gecko) chrome/159.0.0.0 safari/537.36 edg/159.0.0.0</p>
+
+     <p>Edge 159.0.4402.78 64-bit<br />
+     mozilla/5.0 (windows nt 10.0; win64; x64) applewebkit/537.36 (khtml, like gecko) chrome/159.0.0.0 safari/537.36 edg/159.0.0.0</p>
+
     </section>
     <hr />
     <section>
@@ -4968,6 +4977,9 @@ return
      mozilla/5.0 (windows nt 10.0; win64; x64; rv:162.0) gecko/20100101 firefox/162.0</p>
 
      <p>Firefox 162.0.1 64-bit<br />
+     mozilla/5.0 (windows nt 10.0; win64; x64; rv:162.0) gecko/20100101 firefox/162.0</p>
+
+     <p>Firefox 162.0.2 64-bit<br />
      mozilla/5.0 (windows nt 10.0; win64; x64; rv:162.0) gecko/20100101 firefox/162.0</p>
 
     </section>
@@ -7547,6 +7559,9 @@ return
      mozilla/5.0 (windows nt 10.0; win64; x64) applewebkit/537.36 (khtml, like gecko) chrome/159.0.0.0 safari/537.36</p>
 
      <p>Chrome 159.0.8154.108 64-bit<br />
+     mozilla/5.0 (windows nt 10.0; win64; x64) applewebkit/537.36 (khtml, like gecko) chrome/159.0.0.0 safari/537.36</p>
+
+     <p>Chrome 159.0.8154.113 64-bit<br />
      mozilla/5.0 (windows nt 10.0; win64; x64) applewebkit/537.36 (khtml, like gecko) chrome/159.0.0.0 safari/537.36</p>
 
     </section>
@@ -11642,6 +11657,9 @@ return
      <p>Opera 142.0.6098.45 64-bit<br />
      mozilla/5.0 (windows nt 10.0; win64; x64) applewebkit/537.36 (khtml, like gecko) chrome/159.0.0.0 safari/537.36 opr/142.0.0.0</p>
 
+     <p>Opera 142.0.6098.63 64-bit<br />
+     mozilla/5.0 (windows nt 10.0; win64; x64) applewebkit/537.36 (khtml, like gecko) chrome/159.0.0.0 safari/537.36 opr/142.0.0.0</p>
+
     </section>
     <hr />
     <section>
@@ -13490,17 +13508,17 @@ return
      <p>Vivaldi 8.3.4191.47 64-bit<br />
      mozilla/5.0 (windows nt 10.0; win64; x64) applewebkit/537.36 (khtml, like gecko) chrome/156.0.0.0 safari/537.36</p>
 
-     <div class='note normal'>The reference to Chrome version changed from Vivaldi 8.3.4191.47 to Vivaldi 8.3.4191.52.</div>
+     <div class='note normal'>The reference to Chrome version inexplicably changed from Vivaldi 8.3.4191.47 to Vivaldi 8.3.4191.52.</div>
 
      <p>Vivaldi 8.3.4191.52 64-bit<br />
      mozilla/5.0 (windows nt 10.0; win64; x64) applewebkit/537.36 (khtml, like gecko) chrome/158.0.0.0 safari/537.36</p>
 
-     <div class='note normal'>The reference to Chrome version changed from Vivaldi 8.3.4191.52 to Vivaldi 8.3.4191.53.</div>
+     <div class='note normal'>The reference to Chrome version inexplicably changed from Vivaldi 8.3.4191.52 to Vivaldi 8.3.4191.53.</div>
 
      <p>Vivaldi 8.3.4191.53 64-bit<br />
      mozilla/5.0 (windows nt 10.0; win64; x64) applewebkit/537.36 (khtml, like gecko) chrome/156.0.0.0 safari/537.36</p>
 
-     <div class='note normal'>The reference to Chrome version changed from Vivaldi 8.3.4191.53 to Vivaldi 8.3.4191.55.</div>
+     <div class='note normal'>The reference to Chrome version inexplicably changed from Vivaldi 8.3.4191.53 to Vivaldi 8.3.4191.55.</div>
 
      <p>Vivaldi 8.3.4191.55 64-bit<br />
      mozilla/5.0 (windows nt 10.0; win64; x64) applewebkit/537.36 (khtml, like gecko) chrome/159.0.0.0 safari/537.36</p>
@@ -13510,6 +13528,11 @@ return
 
      <p>Vivaldi 8.3.4191.59 64-bit<br />
      mozilla/5.0 (windows nt 10.0; win64; x64) applewebkit/537.36 (khtml, like gecko) chrome/159.0.0.0 safari/537.36</p>
+
+     <div class='note normal'>The reference to Chrome version inexplicably changed from Vivaldi 8.3.4191.59 to Vivaldi 8.3.4191.64.</div>
+
+     <p>Vivaldi 8.3.4191.64 64-bit<br />
+     mozilla/5.0 (windows nt 10.0; win64; x64) applewebkit/537.36 (khtml, like gecko) chrome/156.0.0.0 safari/537.36</p>
 
     </section>
     <hr />
@@ -14618,6 +14641,17 @@ return
 
      <p>SeaMonkey 2.53.24 64-bit (Identify As SeaMonkey And Advertise Firefox Compatibility)<br />
      mozilla/5.0 (windows nt 10.0; win64; x64; rv:140.0) gecko/20100101 firefox/140.0 seamonkey/2.53.24</p>
+
+     <div class='note normal'>SeaMonkey 2.53.25 released when Firefox was at version 162.0.1.</div>
+
+     <p>SeaMonkey 2.53.25 64-bit (Identify As Firefox)<br />
+     mozilla/5.0 (windows nt 10.0; win64; x64; rv:140.0) gecko/20100101 firefox/140.0</p>
+
+     <p>SeaMonkey 2.53.25 64-bit (Identify As SeaMonkey)<br />
+     mozilla/5.0 (windows nt 10.0; win64; x64; rv:140.0) gecko/20100101 seamonkey/2.53.25</p>
+
+     <p>SeaMonkey 2.53.25 64-bit (Identify As SeaMonkey And Advertise Firefox Compatibility)<br />
+     mozilla/5.0 (windows nt 10.0; win64; x64; rv:140.0) gecko/20100101 firefox/140.0 seamonkey/2.53.25</p>
 
     </section>
     <hr />
